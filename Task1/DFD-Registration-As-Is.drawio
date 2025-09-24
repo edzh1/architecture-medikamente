@@ -1,0 +1,65 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0" version="28.0.9">
+  <diagram name="Страница — 1" id="2ZZZHWhFM_4bXLoTAtrW">
+    <mxGraphModel dx="1782" dy="1066" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Q8GpiiwEAu-Ouq4G_tS8-94" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;curved=0;" parent="1" source="Q8GpiiwEAu-Ouq4G_tS8-2" target="Q8GpiiwEAu-Ouq4G_tS8-32" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Q8GpiiwEAu-Ouq4G_tS8-241" value="&lt;div&gt;системные&lt;/div&gt;&lt;div&gt;метаданные&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="Q8GpiiwEAu-Ouq4G_tS8-94" vertex="1" connectable="0">
+          <mxGeometry x="-0.1" y="-3" relative="1" as="geometry">
+            <mxPoint x="13" y="3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Q8GpiiwEAu-Ouq4G_tS8-2" value="Модуль администрирования" style="html=1;dashed=0;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="240" y="130" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Q8GpiiwEAu-Ouq4G_tS8-89" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;curved=0;" parent="1" source="Q8GpiiwEAu-Ouq4G_tS8-32" target="Q8GpiiwEAu-Ouq4G_tS8-79" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="65" y="270" />
+              <mxPoint x="209" y="270" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Q8GpiiwEAu-Ouq4G_tS8-174" value="Персональные,&nbsp;&lt;div&gt;контактные данные&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="Q8GpiiwEAu-Ouq4G_tS8-89" vertex="1" connectable="0">
+          <mxGeometry x="-0.0138" relative="1" as="geometry">
+            <mxPoint x="4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Q8GpiiwEAu-Ouq4G_tS8-244" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=0;" parent="1" source="Q8GpiiwEAu-Ouq4G_tS8-32" target="Q8GpiiwEAu-Ouq4G_tS8-243" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Q8GpiiwEAu-Ouq4G_tS8-245" value="Цифровые копии&nbsp;&lt;div&gt;документов&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="Q8GpiiwEAu-Ouq4G_tS8-244" vertex="1" connectable="0">
+          <mxGeometry x="0.3407" y="2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Q8GpiiwEAu-Ouq4G_tS8-32" value="Сервис регистрации клиентов" style="html=1;dashed=0;whiteSpace=wrap;rounded=1;fillColor=#dae8fc;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="10" y="200" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Q8GpiiwEAu-Ouq4G_tS8-79" value="excel:ClientProfiles" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="148.97" y="200" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Q8GpiiwEAu-Ouq4G_tS8-243" value="Хранилище документов" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="148.97000000000003" y="310" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Q8GpiiwEAu-Ouq4G_tS8-246" value="1. Подсистема регистрации клиентов" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="40" y="40" width="240" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="B6Jqz8_FTckxAK5adhep-5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.25;entryY=0;entryDx=0;entryDy=0;curved=0;" parent="1" source="B6Jqz8_FTckxAK5adhep-4" target="Q8GpiiwEAu-Ouq4G_tS8-32" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B6Jqz8_FTckxAK5adhep-6" value="Личная информация" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="B6Jqz8_FTckxAK5adhep-5" vertex="1" connectable="0">
+          <mxGeometry x="-0.2454" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="B6Jqz8_FTckxAK5adhep-4" value="Клиентская подсистема" style="html=1;dashed=0;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="240" y="80" width="120" height="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
